@@ -1,0 +1,1 @@
+Through this Data Analytics course, I hope to build strong technical skills in data analysis, version control, and business intelligence so I can bridge my background in brand strategy and design with data-driven insights. I am excited to grow my portfolio and apply these tools to real-world analytics roles.
