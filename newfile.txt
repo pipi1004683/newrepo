@@ -1,1 +1,2 @@
-Here is my 2nd line of text 
+Here is my 2nd line of text
+Here is another line of text 
